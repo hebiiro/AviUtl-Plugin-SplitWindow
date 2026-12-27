@@ -8,8 +8,8 @@ AviUtl のウィンドウを再帰分割可能なペインに貼り付けられ�
 ## 📺ニコニコ動画
 
 たくさんの親登録ありがとうございます！<br>
-<a href="https://www.nicovideo.jp/watch/sm47082879">
-<img src="images/sm47082879.jpg" alt="ニコニコ動画" width="45%">
+<a href="https://www.nicovideo.jp/watch/sm40817200">
+<img src="images/sm40817200.jpg" alt="ニコニコ動画" width="45%">
 </a>
 
 ## 導入方法
